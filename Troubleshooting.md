@@ -8,6 +8,12 @@ This will create entries in the database table magebase_dps_debug for all commun
 Please supply these when asking for support. !!! ATTENTION these contain your dps username and password (credit card data should already be filtered) - blank these out before posting them publicly!!! 
 
 ### Error Messages
+
+`Unable to Connect to ssl://sec.paymentexpress.com:443. Error #0: php_network_getaddresses: getaddrinfo failed: Temporary failure in name resolution`
+
+This error indicates that your server can't connect to the payment express servers. This is an issue on the networking layer and your system admin or webhost needs to address this.
+
+
 MageBaseDps failed with exception - see exception.log
 
 And the following entry in var/log/exception.log  
